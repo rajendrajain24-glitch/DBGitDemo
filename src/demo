@@ -2,3 +2,4 @@ use uc01;
 use gold;  
 show tables;
 select 1;
+select 2;
